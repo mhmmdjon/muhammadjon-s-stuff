@@ -1,0 +1,646 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+
+}
+
+
+
+
+.cont {
+    max-width: 1367px;
+    width: 100%;
+    margin: 0 auto;
+
+}
+
+.katta_quti {
+    background: #1C121F;
+
+    .quti {
+        background-image: url(./img/Blurr\ effect.png);
+        background-repeat: no-repeat;
+        background-position-x: 740px;
+
+    }
+
+
+    nav {
+        display: flex;
+        align-items: center;
+        padding-top: 20px;
+        margin-bottom: 171px;
+
+
+        a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+
+
+        }
+
+        a:hover {
+            color: #FFCE4E;
+        }
+
+        ul {
+            display: flex;
+            list-style: none;
+            gap: 64px;
+            padding: 0 161px 0 563px;
+
+            .exp {
+                color: #FFCE4E;
+                text-decoration: underline;
+            }
+
+            .exp:hover {
+                color: white;
+            }
+
+
+
+        }
+
+        button {
+            width: 195px;
+            height: 64px;
+            background: none;
+            border: 1px solid #FFCE4E;
+            font-size: 18px;
+            color: #FFCE4E;
+
+        }
+    }
+
+    header {
+        display: flex;
+
+        .hdr_lft {
+            h1 {
+                font-size: 85px;
+                color: white;
+                line-height: 130px;
+            }
+
+            .explr {
+                width: 257px;
+                height: 84px;
+                background: #FFCE4E;
+                font-size: 28px;
+                border: none;
+                margin-top: 77px;
+                margin-bottom: 121px;
+
+
+            }
+
+            .crt {
+                width: 257px;
+                height: 84px;
+                background: none;
+                font-size: 28px;
+                border: 1px solid #FFCE4E;
+                color: white;
+                margin-left: 48px;
+            }
+
+            .cards {
+                display: flex;
+
+                gap: 103px;
+
+                h2 {
+                    font-size: 62px;
+                    color: white;
+
+                }
+
+                p {
+                    font-size: 24px;
+                    color: #9B9E9A;
+
+                }
+            }
+
+        }
+
+        .hdr_rght {
+            img {
+                padding: 0 0 0 89px;
+            }
+        }
+    }
+
+    .marque_box {
+
+        .box {
+            margin-top: 190px;
+            margin-bottom: 184px;
+            display: flex;
+            align-items: center;
+            gap: 132px;
+        }
+    }
+
+
+    .live {
+
+        h1 {
+            text-align: center;
+            font-size: 64px;
+            color: white;
+            background-image: url(./img/circle.png);
+            background-repeat: no-repeat;
+            background-position-x: 444px;
+            height: 130px;
+            line-height: 130px;
+
+
+
+        }
+    }
+
+    .cards_2 {
+        display: flex;
+        gap: 42px;
+        padding-top: 84px;
+
+        .card {
+            width: 495px;
+            background: #3D2942;
+            padding: 32px;
+
+
+
+
+            .info {
+                display: flex;
+                align-items: center;
+                padding-top: 28px;
+
+                .art {
+                    padding-left: 16px;
+                    padding-right: 149px;
+                    line-height: 35px;
+
+
+
+                    h4 {
+                        width: 146px;
+                        font-size: 28px;
+                        color: white;
+
+                    }
+
+                    p {
+                        font-size: 20px;
+                        color: #BDAAC1;
+                    }
+
+
+                }
+
+
+                .like {
+                    display: flex;
+                    gap: 8px;
+                    width: 28px;
+                    height: 25px;
+
+                    p {
+                        font-size: 22px;
+                        color: #76607A;
+                    }
+
+                }
+            }
+
+            .bid {
+                display: flex;
+                margin-top: 28px;
+                gap: 206px;
+
+                p {
+                    font-size: 24px;
+                    color: #BDAAC1;
+
+                }
+
+                h4 {
+                    font-size: 24px;
+                    color: white;
+
+
+                }
+            }
+
+            button {
+                width: 431px;
+                height: 78px;
+                background: none;
+                border: 1px solid #FDE8B3;
+                font-size: 24px;
+                margin-top: 40px;
+                color: white;
+
+            }
+
+        }
+    }
+
+
+    .view {
+        display: flex;
+        justify-content: center;
+        margin-top: 84px;
+
+
+        button {
+            width: 257px;
+            height: 84px;
+            background: none;
+            border: 3px solid #745308;
+            font-size: 30px;
+            color: white;
+
+        }
+    }
+
+    .works {
+        margin-top: 254px;
+
+        .arrow {
+            margin-bottom: 53px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 64px;
+            color: white;
+            line-height: 130px;
+            margin-bottom: 34px;
+
+        }
+
+        .steps {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+
+
+
+
+            .step {
+                text-align: center;
+
+                h4 {
+                    font-size: 24px;
+                    color: #FFCE4E;
+                    margin-top: 32px;
+
+                }
+            }
+
+
+
+        }
+    }
+
+    .popular {
+        h1 {
+            text-align: center;
+            font-size: 64px;
+            color: white;
+            background-image: url(./img/circle\ red.png);
+            background-repeat: no-repeat;
+            background-position-x: 360px;
+            background-position-y: 10px;
+            margin-bottom: 106px;
+            margin-top: 174px;
+            line-height: 130px;
+
+        }
+
+    }
+
+    .cards_3 {
+        display: flex;
+        gap: 36px;
+
+        .cardd {
+            width: 525px;
+            background: #3D2942;
+            padding: 36px;
+
+
+
+
+            .infoo {
+                display: flex;
+                align-items: center;
+                margin-top: 24px;
+
+                h3 {
+                    padding-right: 166px;
+                    padding-left: 20px;
+                    font-size: 32px;
+                    color: white;
+                    font-weight: 500;
+                }
+
+                p {
+                    font-size: 20px;
+                    color: #C2B5C6;
+
+
+                }
+            }
+        }
+
+        .last {
+            background: #291B2C;
+        }
+    }
+
+
+    .cards_4 {
+        display: flex;
+        gap: 42px;
+
+        .cardss {
+            width: 415px;
+            background: #3D2942;
+            padding: 32px;
+
+
+            .img_btn {
+                height: 306px;
+                background-image: url(./img/woman.png);
+                background-repeat: no-repeat;
+
+                button {
+                    width: 246px;
+                    height: 70px;
+                    background: #FFCE4E;
+                    border: none;
+                    font-size: 24px;
+                    margin: 137px 69px 0 36px;
+                }
+
+            }
+
+            .info_4 {
+                display: flex;
+                align-items: center;
+                margin-top: 16px;
+
+                .artt {
+                    padding-left: 12px;
+                    padding-right: 94px;
+
+                    h4 {
+                        font-size: 24px;
+
+                    }
+
+                    p {
+                        line-height: 28px;
+                        font-size: 18px;
+
+                    }
+                }
+
+                .likee {
+                    display: flex;
+                    align-items: center;
+                    gap: 12px;
+
+                    p {
+                        font-size: 24px;
+
+                    }
+
+                }
+            }
+
+            .bidd {
+                display: flex;
+                justify-content: space-between;
+                margin-top: 24px;
+
+                p {
+                    font-size: 20px;
+
+                }
+
+                h4 {
+                    font-size: 20px;
+
+                }
+            }
+        }
+    }
+
+
+    .sections {
+        display: flex;
+        gap: 72px;
+
+        .s {
+            width: 608px;
+            background: #302034;
+            padding: 28px;
+            display: flex;
+            align-items: center;
+            margin-bottom: 56px;
+
+            .profile {
+                width: 104px;
+                height: 104px;
+
+            }
+
+
+            .dee {
+                margin-left: 24px;
+                margin-right: 100px;
+
+                h5 {
+                    font-size: 32px;
+                    color: white;
+
+                }
+
+                p {
+                    font-size: 24px;
+                    color: #BDAAC1;
+                    margin-top: 8px;
+
+                }
+            }
+
+            .line {
+                margin-right: 45px;
+            }
+
+            .items {
+                h5 {
+                    font-size: 32px;
+                    color: white;
+                    text-align: center;
+
+
+                }
+
+                p {
+                    font-size: 24px;
+                    color: #908294;
+
+                }
+            }
+        }
+
+    }
+
+    .top {
+        text-align: center;
+        background-image: url(./img/circle\ red.png);
+        background-repeat: no-repeat;
+        padding: 20px;
+        background-position-x: 450px;
+        margin-top: 184px;
+        margin-bottom: 80px;
+
+
+        h1 {
+            font-size: 64px;
+            color: white;
+
+        }
+    }
+
+
+    footer {
+        margin-top: 197px;
+
+
+        .subs {
+            h1 {
+                text-align: center;
+                font-size: 64px;
+                color: white;
+
+            }
+
+            .mail {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin-top: 24px;
+
+
+
+                input {
+                    width: 436px;
+                    background: none;
+                    border: 1px solid #FFCE4E;
+                    padding: 30px 53px;
+                    font-size: 24px;
+                    color: #A48EA9;
+
+                }
+
+                button {
+                    width: 244px;
+                    font-size: 24px;
+                    background: #E7B226;
+                    height: 93px;
+
+                }
+            }
+
+        }
+
+        .bottom {
+            margin-top: 232px;
+            display: flex;
+            align-items: center;
+
+            .media_links {
+                margin-left: 51px;
+                margin-right: 198px;
+
+                p {
+                    font-size: 20px;
+                    color: #96839B;
+                    line-height: 36px;
+
+                }
+
+                .icons {
+                    display: flex;
+                    align-items: center;
+                    gap: 29px;
+                    margin-top: 52px;
+                    margin-bottom: 52px;
+                }
+
+            }
+
+            .about_us {
+                margin-right: 251px;
+
+                h5 {
+                    font-size: 24px;
+                    color: white;
+
+                }
+
+                p {
+                    font-size: 20px;
+                    color: #96839B;
+                    line-height: 60px;
+                }
+
+            }
+
+
+            .spprt {
+                h5 {
+                    font-size: 24px;
+                    color: white;
+
+                }
+
+                p {
+                    font-size: 20px;
+                    color: #96839B;
+                    line-height: 60px;
+                }
+
+            }
+
+        }
+    }
+
+    .explr {
+        text-align: center;
+        background-image: url(./img/circle.png);
+        background-repeat: no-repeat;
+        padding: 20px;
+        background-position-x: 320px;
+        margin-top: 184px;
+        margin-bottom: 80px;
+
+        h1 {
+            font-size: 64px;
+            color: white;
+
+        }
+    }
+}
